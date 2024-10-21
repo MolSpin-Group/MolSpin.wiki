@@ -1,0 +1,3 @@
+<p>The MolSpin software was created by <b>Claus Nielsen</b> during his PhD studies with the <a href="https://quantbiolab.com/" target="_blank"><b>Quantum Biology and Computational Physics Group</b></a> at the University of Southern Denmark.</p>
+<p>Since 2021, <b>Luca Gerhards</b>, who is a member of the Quantum Biology and Computational Physics Group at the Carl-von-Ossiektzky University of Oldenburg, has been maintaining and extending the MolSpin software.</p>
+<p>For any questions please send an email to: <b>luca.gerhards(att)quantum-chemistry.org</b></p>
