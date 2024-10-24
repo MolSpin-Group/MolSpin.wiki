@@ -18,8 +18,8 @@
 
 <!-- Code block for the commands -->
 <pre><code>
-sudo update     // Updating Ubuntu
-sudo upgrade    // Upgrading Ubuntu, these two commands are done to get 
+sudo apt-get install update     // Updating Ubuntu
+sudo apt-get install upgrade    // Upgrading Ubuntu, these two commands are done to get 
                 // the most recent Ubuntu version and compilers.
 sudo apt-get install liblapack-dev // Get LAPACK library.
 sudo apt-get install libblas-dev  // Get OPEBLAS library.
