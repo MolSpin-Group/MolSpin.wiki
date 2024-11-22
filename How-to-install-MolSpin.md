@@ -18,11 +18,12 @@
 
 <!-- Code block for the commands -->
 <pre><code>
-sudo apt-get install update     // Updating Ubuntu
-sudo apt-get install upgrade    // Upgrading Ubuntu, these two commands are done to get 
-                // the most recent Ubuntu version and compilers.
+sudo apt update     // Updating Ubuntu
+sudo apt upgrade    // Upgrading Ubunutu, these two commands are done to get 
+                // the most recent Ubunutu version and compilers.
+apt-cache search openblas // to see what openblas version is available
 sudo apt-get install liblapack-dev // Get LAPACK library.
-sudo apt-get install libblas-dev  // Get OPEBLAS library.
+sudo apt-get install libblas-dev  // Get OPENBLAS library.
 sudo apt-get install libboost-dev // Installs files for the Boost C++ libraries.
 sudo apt-get install libarmadillo-dev // Get Armadillo.
 </code></pre>
